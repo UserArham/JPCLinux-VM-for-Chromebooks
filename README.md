@@ -90,7 +90,7 @@ Much more than v86 requires. These are used with a **SeaBios** bootup, whenever 
 | Windows 2000 | Windows NT | 28 MB | ❌ | Too large |
 | Windows 7 / 8 / 10 (x86) | Windows NT | 100+ MB | ❌ | Impossible in v86 |
 | 86-DOS | DOS | 0.1 MB | ✅ | Minimal |
-| Exploring IBM | DOS | 0.1 MB | ✅ | Educational |
+| Exploring IBM | DOS | 0.1 MB | ✅ | Un-educational because it has no Roblox 😭 |
 | FreeDOS | DOS | 0.6 MB | ✅ | Lightweight |
 | FreeGEM | DOS | 1.6 MB | ✅ | Fits |
 | Xcom | DOS | 1.3 MB | ✅ | Fits |
